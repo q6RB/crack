@@ -1,0 +1,100 @@
+﻿<!--
+   ~Exception Report
+    - Exception Name
+    - Exception Message
+    - Exception StackTrace
+    - Client Username
+    - Client HWID
+    - Client Message
+-->
+<html>
+   <head>
+      <title>Exception Report</title>
+      <style>
+         h2 {
+            margin-top: 0px;
+            margin-bottom: 0px;
+         }
+
+         table {
+            width: 100%;
+            font-weight: bold;
+            padding-left: 2px;
+            border-spacing: 0px;
+         }
+
+         #LightLine {
+            border-bottom: solid 1px;
+         }
+
+         #MultiLine {
+            border-bottom: solid 1px;
+            word-break: break-word;
+            padding-left: 2px;
+         }
+      </style>
+   </head>
+   <body style="color: #000000;font-family: 'Segoe UI Light';font-weight: bold;background-color: #E0E0E0" >
+      <h1 style="border-bottom: solid 2px;margin-bottom: 5px;margin-top: 0px" >Exception Report</h1>
+      <div style="padding-left: 2px;" >
+         <h2>Exception</h2>
+         <table>
+            <tbody>
+               <tr>
+                  <td id="LightLine" >Name:</td>
+                  <td id="LightLine" >%EX_NAME%</td>
+               </tr>
+            </tbody>
+         </table>
+         <table>
+            <tbody>
+               <tr>
+                  <td>Message:</td>
+               </tr>
+               <tr>
+                  <td id="MultiLine" >%EX_MESSAGE%</td>
+               </tr>
+            </tbody>
+         </table>
+         <table>
+            <tbody>
+               <tr>
+                  <td>StackTrace:</td>
+               </tr>
+               <tr>
+                  <td id="MultiLine" >%EX_STACKTRACE%</td>
+               </tr>
+            </tbody>
+         </table>
+         <h2>Client</h2>
+         <table>
+            <tbody>
+               <tr>
+                  <td id="LightLine" >Username:</td>
+                  <td id="LightLine" >%CLIENT_NAME%</td>
+               </tr>
+            </tbody>
+         </table>
+         <table>
+            <tbody>
+               <tr>
+                  <td>HWID:</td>
+               </tr>
+               <tr>
+                  <td id="MultiLine" >%CLIENT_HWID%</td>
+               </tr>
+            </tbody>
+         </table>
+         <table style="display: none;" >
+            <tbody>
+               <tr>
+                  <td>Message:</td>
+               </tr>
+               <tr>
+                  <td id="MultiLine" >%CLIENT_MESSAGE%</td>
+               </tr>
+            </tbody>
+         </table>
+      </div>
+   </body>
+</html>

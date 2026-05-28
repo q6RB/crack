@@ -1,0 +1,2 @@
+C:\Users\kingb\OneDrive\Desktop\GcWr Soures by q6RB mtord\GcWr RTM Tool\obj\x86\Debug\GcWr RTM Tool.csproj.AssemblyReference.cache
+C:\Users\kingb\OneDrive\Desktop\GcWr Soures by q6RB mtord\GcWr RTM Tool\obj\x86\Debug\GcWr RTM Tool.csproj.CoreCompileInputs.cache
